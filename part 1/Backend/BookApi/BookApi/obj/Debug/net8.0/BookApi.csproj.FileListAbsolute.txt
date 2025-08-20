@@ -1,0 +1,56 @@
+E:\.net\BookApi\BookApi\bin\Debug\net8.0\appsettings.Development.json
+E:\.net\BookApi\BookApi\bin\Debug\net8.0\appsettings.json
+E:\.net\BookApi\BookApi\bin\Debug\net8.0\BookApi.staticwebassets.endpoints.json
+E:\.net\BookApi\BookApi\bin\Debug\net8.0\BookApi.exe
+E:\.net\BookApi\BookApi\bin\Debug\net8.0\BookApi.deps.json
+E:\.net\BookApi\BookApi\bin\Debug\net8.0\BookApi.runtimeconfig.json
+E:\.net\BookApi\BookApi\bin\Debug\net8.0\BookApi.dll
+E:\.net\BookApi\BookApi\bin\Debug\net8.0\BookApi.pdb
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\BookApi.GeneratedMSBuildEditorConfig.editorconfig
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\BookApi.AssemblyInfoInputs.cache
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\BookApi.AssemblyInfo.cs
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\BookApi.csproj.CoreCompileInputs.cache
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\BookApi.MvcApplicationPartsAssemblyInfo.cache
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\scopedcss\bundle\BookApi.styles.css
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.build.json
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.development.json
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\BookApi.dll
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\refint\BookApi.dll
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\BookApi.pdb
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\BookApi.genruntimeconfig.cache
+E:\.net\BookApi\BookApi\obj\Debug\net8.0\ref\BookApi.dll
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\bin\Debug\net8.0\appsettings.Development.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\bin\Debug\net8.0\appsettings.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\bin\Debug\net8.0\BookApi.staticwebassets.endpoints.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\bin\Debug\net8.0\BookApi.exe
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\bin\Debug\net8.0\BookApi.deps.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\bin\Debug\net8.0\BookApi.runtimeconfig.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\bin\Debug\net8.0\BookApi.dll
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\bin\Debug\net8.0\BookApi.pdb
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\BookApi.GeneratedMSBuildEditorConfig.editorconfig
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\BookApi.AssemblyInfoInputs.cache
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\BookApi.AssemblyInfo.cs
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\BookApi.csproj.CoreCompileInputs.cache
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\BookApi.MvcApplicationPartsAssemblyInfo.cache
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\scopedcss\bundle\BookApi.styles.css
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.build.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.development.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\BookApi.dll
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\refint\BookApi.dll
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\BookApi.pdb
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\BookApi.genruntimeconfig.cache
+E:\.net\UDEMY\part 1\Backend\BookApi\BookApi\obj\Debug\net8.0\ref\BookApi.dll
